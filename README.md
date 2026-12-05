@@ -2,7 +2,7 @@
 
 WebMorph is a payment dashboard built for the Spectov Hackathon (SNH-WD-02). A shop owner might ask two questions on the same day. “How are sales today?” needs a chart. “Why did this payment fail?” needs the story of one payment.
 
-You can type either question into the dashboard. Ask about sales and you can click an hour to see its payments. Ask about failures and the dashboard shows the failed payments first. Pick one to see what went wrong, when it happened, and what you can do next.
+We can type either question into the dashboard. Ask about sales and we can click an hour to see its payments. we can Ask about failures and the dashboard shows the failed payments first. Pick one to see what went wrong, when it happened, and what you can do next.
 
 ## Try it
 
@@ -23,7 +23,6 @@ In the first terminal, start the backend:
 
 ```sh
 cd backend
-npm ci
 npm run dev
 ```
 
@@ -31,7 +30,6 @@ In the second terminal, start the frontend:
 
 ```sh
 cd frontend
-npm ci
 npm run dev
 ```
 
