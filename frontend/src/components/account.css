@@ -1,0 +1,25 @@
+.account-page {
+  display: grid; place-items: center; min-height: 100vh; padding: 24px;
+  background: radial-gradient(ellipse at 18% 28%, #222644, transparent 56%), #0b0f19;
+}
+.account-layout { width: min(940px,100%); display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(24px,6vw,80px); align-items: center; }
+.account-brand,.account-example,.account-strip { display: flex; align-items: center; gap: 12px; }
+.account-brand { font-size: 19px; font-weight: 700; color: #bcbcff; }
+.account-preview h1 { font-size: clamp(36px,5vw,62px); line-height: 1.04; letter-spacing: -.05em; margin: 24px 0 14px; }
+.account-preview p,.account-card p,.account-example small { color: #b6c1d4; line-height: 1.6; }
+.account-preview p { max-width: 39ch; font-size: 17px; }
+.account-example { margin-top: 20px; } .account-example svg { color: #88dce5; }
+.account-example small { display: block; font-size: 14px; }
+.account-card { border: 1px solid #343d57; border-radius: 20px; padding: clamp(24px,4vw,40px); background: #151c2d; }
+.account-card h2 { margin: 0; font-size: 30px; letter-spacing: -.035em; }
+.account-card form,.account-card label { display: grid; gap: 8px; }
+.account-card form { gap: 16px; margin-top: 24px; }
+.account-card input { padding: 12px; background: #0c1220; border: 1px solid #4d5871; border-radius: 8px; color: white; font: inherit; }
+.account-card button,.account-strip button { font: inherit; cursor: pointer; }
+.account-primary { background: #7970e8; color: #101020; font-weight: 700!important; padding: 12px; border: 0; border-radius: 8px; }
+.account-switch,.account-strip button { color: #c4bdff; background: transparent; border: 0; padding: 10px 0; }
+.account-switch { margin-top: 12px; }
+.account-strip { justify-content: flex-end; flex-wrap: wrap; padding: 4px max(20px,calc((100vw - 1380px)/2)); border-bottom: 1px solid var(--border); }
+.account-card [role=alert],.account-strip [role=alert] { color: #ffb6b6; }
+.layout-reason { flex-basis: 100%; margin: 4px 0; color: var(--text); line-height: 1.5; }
+@media(max-width:700px){.account-layout{grid-template-columns:1fr;max-width:440px}.account-example{display:none}.account-page{padding:18px}.account-preview h1{margin-top:12px}.account-strip{justify-content:center}}

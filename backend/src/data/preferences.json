@@ -1,0 +1,170 @@
+{
+  "intentCorrections": [
+    {
+      "query": "Investigate today's failed transactions.",
+      "fromIntent": "default_overview",
+      "toIntent": "risk_compliance",
+      "timestamp": "2026-12-05T00:14:04.541Z"
+    }
+  ],
+  "widgetWeights": {},
+  "interactionHistory": [
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "risk_compliance",
+      "device": "mobile",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:27:22.067Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "risk_compliance",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:14:04.598Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "default_overview",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:14:01.758Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "sales_overview",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:57.625Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "sales_overview",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:54.496Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:51.035Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:49.767Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:48.348Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:45.543Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:40.108Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:38.540Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:33.306Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:24.637Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:22.781Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:20.554Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:16.365Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:15.403Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:13.604Z"
+    },
+    {
+      "query": "Investigate today's failed transactions.",
+      "intent": "investigate_failures",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:08.942Z"
+    },
+    {
+      "query": "How are sales today?",
+      "intent": "sales_overview",
+      "device": "desktop",
+      "urgency": "normal",
+      "timestamp": "2026-12-05T00:13:03.796Z"
+    }
+  ],
+  "txResolutions": {
+    "TX-9042": {
+      "resolutionStatus": "resolved",
+      "note": "",
+      "updatedAt": "2026-12-04T16:47:03.201Z"
+    },
+    "TX-9044": {
+      "resolutionStatus": "escalated",
+      "note": "",
+      "updatedAt": "2026-12-05T00:13:40.084Z"
+    },
+    "TX-9057": {
+      "resolutionStatus": "resolved",
+      "note": "",
+      "updatedAt": "2026-12-05T00:13:51.016Z"
+    }
+  }
+}

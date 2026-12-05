@@ -1,0 +1,19 @@
+{
+  "name": "webmorph-backend",
+  "version": "1.0.0",
+  "description": "WebMorph Intent-Driven Adaptive UI Backend",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jose": "6.2.10"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
